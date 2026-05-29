@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="Black">
-    <option name="sdkName" value="Python 3.14 (SYSTEM ACADEMIC)" />
+    <option name="sdkName" value="Python 3.14 (System Academic)" />
   </component>
-  <component name="ProjectRootManager" version="2" project-jdk-name="Python 3.14 (SYSTEM ACADEMIC)" project-jdk-type="Python SDK" />
+  <component name="ProjectRootManager" version="2" project-jdk-name="Python 3.14 (System Academic)" project-jdk-type="Python SDK" />
 </project>
